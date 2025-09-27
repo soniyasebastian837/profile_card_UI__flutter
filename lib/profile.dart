@@ -32,7 +32,9 @@ class Myprofile extends StatelessWidget {
                 CircleAvatar(
                   backgroundColor: Colors.purple,
                   radius: 80,
-                  backgroundImage: NetworkImage("https://t3.ftcdn.net/jpg/15/34/03/58/360_F_1534035806_6gn57ou4V0dVZY6l30h6nEB5gWQRAP6v.jpg"),
+                  backgroundImage: NetworkImage(
+                    "https://t3.ftcdn.net/jpg/15/34/03/58/360_F_1534035806_6gn57ou4V0dVZY6l30h6nEB5gWQRAP6v.jpg",
+                  ),
                 ),
                 SizedBox(height: 12),
                 Text(
